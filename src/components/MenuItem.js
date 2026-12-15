@@ -5,7 +5,7 @@ function MenuItem({ item, onAddToOrder }) {
   return (
     <div className="menu-item">
       <div className="menu-item-image">
-        <img src={`/images/${item.image}`} alt={item.name} />
+        <img src={`${process.env.PUBLIC_URL}/images/${item.image}`} alt={item.name} />
       </div>
       <div className="menu-item-content">
         <div className="menu-item-header">

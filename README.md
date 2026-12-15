@@ -4,6 +4,8 @@
 
 A restaurant menu and ordering app built with **React 19**. Guests browse the menu by category, build an order, change quantities and place it for their table.
 
+**Live demo:** https://mmanesyan.github.io/menu-app
+
 ## Features
 
 - Menu grouped into **Starters, Main Course, Desserts and Drinks**, with anchor navigation in the header
@@ -44,3 +46,7 @@ src/
     Footer.js
 public/images/           # Dish photos
 ```
+
+## License
+
+[MIT](LICENSE)
